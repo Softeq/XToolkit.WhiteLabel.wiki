@@ -11,3 +11,4 @@ Welcome to the XToolkit.WhiteLabel wiki!
 - [Create Activity](Create-Activity)
 - Features
   - [Page Navigation Service](Page-Navigation-Service)
+  - [Permissions](Permissions)
