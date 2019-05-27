@@ -25,7 +25,7 @@ Assembly: `Softeq.XToolkit.Permissions.iOS`
 
 Predefined permissions:
 
-Use        | Plugin.Permissions
+Our enum   | Plugin.Permissions
 -----------|--------------------
 Camera     | Permission.Camera
 Storage    | Permission.Storage
@@ -44,7 +44,7 @@ Assembly: `Softeq.XToolkit.Permissions.Droid`
 
 Predefined permissions:
 
-Use        | Plugin.Permissions
+Our enum   | Plugin.Permissions
 -----------|--------------------
 Camera     | Permission.Camera
 Storage    | Permission.Storage
