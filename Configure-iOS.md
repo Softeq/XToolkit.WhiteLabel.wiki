@@ -1,6 +1,4 @@
-## Configure iOS
-
-#### Configure AppDelegate file
+## Configure AppDelegate file
 Copy and replace AppDelegate:
 
 ```csharp
@@ -63,7 +61,7 @@ public class AppDelegate : AppDelegateBase
 }
 ```
 
-#### Create and initialize Storyboard
+## Create and initialize Storyboard
 
 1. Create `MyCustomNamePage1ViewConstroller` class
 
@@ -86,4 +84,4 @@ public partial class MyCustomNamePageViewController : ViewControllerBase<MyCusto
     1. `Class` to `MuCustomNamePageViewController.cs`     
     2. `Storyboard Id` to `MuCustomNameViewController`
 
-After this steps you should be able to navigate to `MyCustomNamePageViewModel`.
+After these steps, you should be able to navigate to `MyCustomNamePageViewModel`.
