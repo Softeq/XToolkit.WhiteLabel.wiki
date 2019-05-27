@@ -6,5 +6,8 @@ Welcome to the XToolkit.WhiteLabel wiki!
 - [Get Started](Get-Started)
   - [Configure iOS](Configure-iOS)
   - [Configure Android](Configure-Android)
+- [Create ViewModel](Create-ViewModel)
+- [Create ViewController](Create-ViewController)
+- [Create Activity](Create-Activity)
 - Features
-  - [Navigation Service](Navigation-Service)
+  - [Page-Navigation Service](Page-Navigation-Service)
