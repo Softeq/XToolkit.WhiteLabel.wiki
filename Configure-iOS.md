@@ -29,25 +29,4 @@ public class AppDelegate : AutoRegistrationAppDelegate
 
 ## Create and initialize Storyboard
 
-1. Create `MyCustomNamePage1ViewConstroller` class
-
-```csharp
-public partial class MyCustomNamePageViewController : ViewControllerBase<MyCustomNamePageViewModel>
-{
-    public MyCustomNamePageViewController(IntPtr handle) : base(handle)
-    {
-    }
-}
-```
-```diff
-+ Note: you have to inherit from ViewControllerBase<MyCustomNamePageViewModel>
-```
-```diff
-+ Note: if you what to use storyboard you have to create constructor MyCustomNameViewConstroller(IntPtr handle) : base(handle). If you load storyboard via code you have to create constructor without parameters.
-```
-
-2. Create `MyCustomNameStoryboard` from `Pages folder-> Add-> New File-> iOS -> Storyboard`. Then open storyboard via Interface Builder(`MyCustomNameStoryboard -> Open With -> XCode Interface Builder`) select `Identity Inspector` and update next properties:
-    1. `Class` to `MuCustomNamePageViewController.cs`     
-    2. `Storyboard Id` to `MuCustomNameViewController`
-
-After these steps, you should be able to navigate to `MyCustomNamePageViewModel`.
+- [Create Storyboard/ViewController](Create-Storyboard-ViewController)
