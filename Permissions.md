@@ -13,18 +13,30 @@ Contract | Description | Implementation
 
 ### Default Platform-Specific implementation
 
-Default implementation handles a set of permissions (`Camera, Storage, Photos, LocationInUse, Notifications`) and has additional behavior for request permissions are double-dialog check and open application settings when permissions Denied.
+Default implementation handles a set of predefined permissions (see below) and has additional behavior for request permissions are double-dialog check and open application settings when permissions Denied.
 
 > Default implementation depends on [Plugin.Permissions](https://www.nuget.org/packages/Plugin.Permissions) and [Xam.Plugins.Settings](https://www.nuget.org/packages/Xam.Plugins.Settings)
 
 ---
 
+#### iOS
+
 Assembly: `Softeq.XToolkit.Permissions.iOS`
+
+Predefined permissions: `Camera, Storage, Photos, LocationInUse, Notifications`
+
+Implementations:
 
 - `PermissionsManager`
 - `PermissionsService`
 
+#### Android
+
 Assembly: `Softeq.XToolkit.Permissions.Droid`
+
+Predefined permissions: `Camera, Storage`
+
+Implementations:
 
 - `PermissionsManager`
 - `PermissionsService`
