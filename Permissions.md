@@ -23,7 +23,15 @@ Default implementation handles a set of predefined permissions (see below) and h
 
 Assembly: `Softeq.XToolkit.Permissions.iOS`
 
-Predefined permissions: `Camera, Storage, Photos, LocationInUse, Notifications`
+Predefined permissions:
+
+Use        | Plugin.Permissions
+-----------|--------------------
+Camera     | Permission.Camera
+Storage    | Permission.Storage
+Photos     | Permission.Photos
+LocationInUse | LocationWhenInUse
+Notifications | -
 
 Implementations:
 
@@ -34,7 +42,12 @@ Implementations:
 
 Assembly: `Softeq.XToolkit.Permissions.Droid`
 
-Predefined permissions: `Camera, Storage`
+Predefined permissions:
+
+Use        | Plugin.Permissions
+-----------|--------------------
+Camera     | Permission.Camera
+Storage    | Permission.Storage
 
 Implementations:
 
