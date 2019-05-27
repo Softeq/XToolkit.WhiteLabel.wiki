@@ -10,4 +10,4 @@ Welcome to the XToolkit.WhiteLabel wiki!
 - [Create ViewController](Create-ViewController)
 - [Create Activity](Create-Activity)
 - Features
-  - [Page-Navigation Service](Page-Navigation-Service)
+  - [Page Navigation Service](Page-Navigation-Service)
