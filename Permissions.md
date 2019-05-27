@@ -30,7 +30,7 @@ Use        | Plugin.Permissions
 Camera     | Permission.Camera
 Storage    | Permission.Storage
 Photos     | Permission.Photos
-LocationInUse | LocationWhenInUse
+LocationInUse | Permission.LocationWhenInUse
 Notifications | -
 
 Implementations:
@@ -48,6 +48,7 @@ Use        | Plugin.Permissions
 -----------|--------------------
 Camera     | Permission.Camera
 Storage    | Permission.Storage
+LocationInUse | Permission.Location
 
 Implementations:
 
