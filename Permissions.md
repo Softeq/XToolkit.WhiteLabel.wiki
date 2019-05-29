@@ -47,6 +47,7 @@ Predefined permissions:
 Our enum   | Plugin.Permissions
 -----------|--------------------
 Camera     | Permission.Camera
+Photos     | Permission.Storage
 Storage    | Permission.Storage
 LocationInUse | Permission.Location
 
