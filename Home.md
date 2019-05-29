@@ -12,6 +12,6 @@ Welcome to the XToolkit.WhiteLabel wiki!
 - Features
   - [Page Navigation Service](Page-Navigation-Service)
   - [Permissions](Permissions)
-- Components
+- [Components](XToolkit-Components)
   - [Common](XToolkit.Common)
   - [Bindings](XToolkit.Bindings)
