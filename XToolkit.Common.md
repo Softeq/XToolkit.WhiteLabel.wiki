@@ -1,6 +1,18 @@
 The most common components without dependencies.
 Almost all projects ~~can~~ should use this library.
 
+## Use separately of WhiteLabel
+
+### Install
+
+You can install this component via NuGet:
+
+```
+Install-Package Softeq.XToolkit.Common
+```
+
+## Description
+
 ### Common
 
 #### Collections
