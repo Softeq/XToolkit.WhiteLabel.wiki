@@ -6,6 +6,10 @@ Light and flexible what allowing to create modular applications, where each modu
 
 ### Motivation 
 
+TODO
+
+### Structure
+
 WhiteLabel contains boilerplate features what you need in every Xamarin projects, like Mvvm, Navigation, IoC. Also, have additional abilities like Permissions, common used ViewModels, simple ImagePicker, and others.
 
 ### Contribution
