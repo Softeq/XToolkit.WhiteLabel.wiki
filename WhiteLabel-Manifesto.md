@@ -19,3 +19,11 @@ If you want to add something to the White Label follow to the checklist below:
 - [ ] It’s a very common feature for every Xamarin project;
 - [ ] It’s a fix of the existing functionality;
 - [ ] TODO...
+
+### Philosophy
+
+Write what you need and no more, but when you write it, do it right.
+
+Avoid implementing features you don’t need. You can’t design a feature without knowing what the constraints are. Implementing features "for completeness" results in unused code that is expensive to maintain, learn about, document, test, etc.
+
+When you do implement a feature, implement it the right way. Avoid workarounds. Workarounds merely kick the problem further down the road, but at a higher cost: someone will have to relearn the problem, figure out the workaround and how to dismantle it (and all the places that now use it), and implement the feature. It’s much better to take longer to fix a problem properly than to be the one who fixes everything quickly but in a way that will require cleaning up later.
