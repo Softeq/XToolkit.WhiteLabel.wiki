@@ -1,5 +1,6 @@
 ## Wiki
 - [Home](Home) of the Wiki
+- [Manifesto](WhiteLabel-Manifesto)
 - [Roadmap](Roadmap)
 
 ### Start
