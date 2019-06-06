@@ -10,6 +10,7 @@
   - [Configure Android](Configure-Android)
 - [Create ViewModel](Create-ViewModel)
 - [Create Storyboard/ViewController](Create-Storyboard-ViewController)
+- [Create iOS Custom View](Create-iOS-Custom-View)
 - [Create Activity](Create-Activity)
 
 ### Features
