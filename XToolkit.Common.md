@@ -69,3 +69,10 @@ RelayCommand | Implementation of ICommand interface
 
 - **ContextExtensions**
 - **BoolToViewStateConverter**
+- **EditTextExtensions**:
+_KeepFocusAtTheEndOfField_ - allows to move cursor to the end of text in EditText when it gains focus
+_SetMaxLengthWithForbiddenSymbols_ - allows to apply limitations of length and/or input symbols on an EditText
+- **IntentExtensions**:
+_HandleIntentAction_ - provides a check of whether there is a component that can launch given intent
+- **StringExtensions**: 
+_FormatSpannable_ methods allow to apply multiple spans to a string
