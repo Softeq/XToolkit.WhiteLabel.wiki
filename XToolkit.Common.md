@@ -70,8 +70,6 @@ RelayCommand | Implementation of ICommand interface
 - **UIViewController**
 - **UITextFieldExtensions**:
 
-_OnChangeCharactersWithLengthAndCharsLimit_ - allows to apply limitations of length and/or input symbols on a UITextField, differently from LengthValidator this method will ignore input if it's invalid. Should be returned from ShouldChangeCharacters callback. (TODO: possibly should be merged with LengthValidator)
-
 ### Common.Droid
 
 - **BoolToViewStateConverter**
@@ -79,17 +77,6 @@ _OnChangeCharactersWithLengthAndCharsLimit_ - allows to apply limitations of len
 #### Droid Extensions
 
 - **ContextExtensions**
-
-##### EditTextExtensions
-
-_KeepFocusAtTheEndOfField_ - allows to move cursor to the end of text in EditText when it gains focus
-
-_SetMaxLengthWithForbiddenSymbols_ - allows to apply limitations of length and/or input symbols on an EditText
-
-##### IntentExtensions
-
-_HandleIntentAction_ - provides a check of whether there is a component that can launch given intent
-
-##### StringExtensions
-
-_FormatSpannable_ methods allow to apply multiple spans to a string
+- **EditTextExtensions**
+- **IntentExtensions**
+- **StringExtensions**
