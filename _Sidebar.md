@@ -21,3 +21,4 @@
 - [Common](XToolkit.Common)
 - [Bindings](XToolkit.Bindings)
 - [WhiteLabel.Droid](WhiteLabel.Droid)
+- [WhiteLabel.iOS](WhiteLabel.iOS)
