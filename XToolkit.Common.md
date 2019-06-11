@@ -33,9 +33,7 @@ BiDictionary | Use this dictionary in case you need fast access to the key by va
 - **Enumerable**
 - **Enum**
 - **Task**
-- **StringExtensions**:
-
-_GetInitialsForName_ - forms a string with initials for a given name string, can be used as text for avatar view
+- **StringExtensions**
 
 #### Helpers
 
