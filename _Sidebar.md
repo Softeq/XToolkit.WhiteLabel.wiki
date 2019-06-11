@@ -20,3 +20,4 @@
 ### [Components](XToolkit-Components)
 - [Common](XToolkit.Common)
 - [Bindings](XToolkit.Bindings)
+- [WhiteLabel.Droid](WhiteLabel.Droid)
