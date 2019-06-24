@@ -16,6 +16,7 @@
 ### Features
 - [Page Navigation Service](Page-Navigation-Service)
 - [Permissions](Permissions)
+- [Push Notifications](Push-Notifications)
 
 ### [Components](XToolkit-Components)
 - [Common](XToolkit.Common)
