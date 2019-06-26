@@ -13,7 +13,7 @@ The list has been broken down into sections, some of which can be done in parall
 
 #### Playground
 - Migrate core functionality from WL Samples to the Playground
-- Create a structure of the playground
+- Review structure for the playground
 
 #### Documentation
 - Documentation of common components
