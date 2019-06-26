@@ -24,7 +24,7 @@ The list has been broken down into sections, some of which can be done in parall
 - Discuss to use Git-flow instead GitHub-flow for WL
 - Create NuGet packages with the new version
 
-### Feature
+### Future
 
 - Add Symbols for NuGet packages [(*)][1]
 - Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
