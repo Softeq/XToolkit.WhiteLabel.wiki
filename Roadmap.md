@@ -1,21 +1,33 @@
+Below is a rough roadmap for the future direction of WhiteLabel This will be a living document that is routinely updated as time and priorities change.
 
-### Now
+The list has been broken down into sections, some of which can be done in parallel and some sequentially. Each will have a rough overview of what’s covered and any development notes around approach.
 
-- Migrate core functionality from WL Samples to the Playground
-- Review WL Azure DevOps jobs
-- Review [ObservableKeyGroupsCollection][0]
+
+### v2.0
+
+- New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104
+- Push-Notifications library (need to upload to WL)
 - Review Common (interfaces)
-- Discuss to use Git-flow instead GitHub-flow for WL
+- Review [ObservableKeyGroupsCollection][0]
 - Clean up WL repo
-- Create new NuGet packages
+
+#### Playground
+- Migrate core functionality from WL Samples to the Playground
+- Create a structure of the playground
+
+#### Documentation
 - Documentation of common components
 - Host static documentation on WL Github Pages in separate (gh-pages) branch
 
+#### Process
+- Review WL Azure DevOps jobs
+- Discuss to use Git-flow instead GitHub-flow for WL
+- Create NuGet packages with the new version
 
 ### Feature
 
 - Add Symbols for NuGet packages [(*)][1]
-- Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common nuget
+- Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
 
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [1]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
