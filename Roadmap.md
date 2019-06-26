@@ -16,7 +16,7 @@ The list has been broken down into sections, some of which can be done in parall
 - Review structure for the playground
 
 #### Documentation
-- Documentation of common components
+- Documentation of common components ([documentation][2])
 - Host static documentation on WL Github Pages in separate (gh-pages) branch
 
 #### Process
@@ -31,3 +31,4 @@ The list has been broken down into sections, some of which can be done in parall
 
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [1]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
+[2]: https://github.com/Softeq/XToolkit.WhiteLabel/tree/documentation
