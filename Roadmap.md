@@ -22,6 +22,7 @@ The list has been broken down into sections, some of which can be done in parall
 #### Process
 - Review WL Azure DevOps jobs
 - Discuss to use Git-flow instead GitHub-flow for WL
+- Add contribution guidelines (PR, issues templates) [(*)][3]
 - Create NuGet packages with the new version
 
 ### Future
@@ -32,3 +33,4 @@ The list has been broken down into sections, some of which can be done in parall
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [1]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
 [2]: https://github.com/Softeq/XToolkit.WhiteLabel/tree/documentation
+[3]: https://help.github.com/en/articles/setting-guidelines-for-repository-contributors
