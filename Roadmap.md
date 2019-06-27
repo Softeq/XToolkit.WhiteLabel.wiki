@@ -5,7 +5,7 @@ The list has been broken down into sections, some of which can be done in parall
 
 ### v2.0
 
-- New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104
+- ~~New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104~~
 - Push-Notifications library (need to upload to WL)
 - Review Common (interfaces)
 - Review [ObservableKeyGroupsCollection][0]
