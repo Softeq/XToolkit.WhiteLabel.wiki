@@ -20,8 +20,7 @@ The list has been broken down into sections, some of which can be done in parall
 - Host static documentation on WL Github Pages in separate (gh-pages) branch
 
 #### Process
-- Review WL Azure DevOps jobs
-- Discuss to use Git-flow instead GitHub-flow for WL
+- ~~Review WL Azure DevOps jobs~~
 - Add contribution guidelines (PR, issues templates) [(*)][3]
 - Create NuGet packages with the new version
 
