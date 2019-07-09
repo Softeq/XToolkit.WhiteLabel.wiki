@@ -110,7 +110,8 @@ implement `RequestNotificationsPermissions` method with toolkit `PermissionManag
 * [ ] iOS: Check silent push notifications (might require additional callback)
 * [x] Possibly get rid of PushTokenStorageService (make it inside library)
 * [x] Remove or rework copy of SafeTaskWrapper
-* [ ] Make Permissions service inside library + allow setting authorization options (UNAuthorizationOptions)
+* [ ] iOS: Handle user changing permissions in settings
+* [x] Make Permissions service inside library + allow setting authorization options (UNAuthorizationOptions)
 * [ ] Handle failed server registration, unregistration + way to determine subscription state
 * [ ] Android: for data notifications determine if in foreground (+ check work with data notifications)
 * [x] Use custom Logger inside library to log errors, etc.
