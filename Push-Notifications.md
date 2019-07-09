@@ -16,13 +16,15 @@
 3. Add implementation for `IRemotePushNotificationsService`:
   - implement methods to send push token to the server and remove it from server
 
-4. Register your implementations in `Bootstrapper` (IPushNotificationsHandler, IRemotePushNotificationsService), also register an implementation of ILogManager
+4. Register your implementations in `Bootstrapper` (IPushNotificationsHandler, IRemotePushNotificationsService), also register an implementation of `ILogManager`
 
-5. Register PushTokenStorageService or your implementation as IPushTokenStorageService in `Bootstrapper`; if you use default PushTokenStorageService then also register IInternalSettings implementation (possibly in platform projects)
+5. Register `PushTokenStorageService` or your implementation as `IPushTokenStorageService` in `Bootstrapper`; if you use default PushTokenStorageService then also register `IInternalSettings` implementation (possibly in platform projects)
 
 ### Optionally
 
 - Add enum for push types and a method to convert string type to enum value
+
+### Usage
 
 - When you want to subscribe to notifications call `IPushNotificationsService` method `RegisterForPushNotifications`
 
