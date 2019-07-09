@@ -4,19 +4,21 @@
 
 ### Setup
 
-1. Add implementation for `IPushNotificationsHandler` do whatever you want in:
+1. Add implementation for `IPushNotificationsHandler`, do whatever you want in:
   - `HandlePushNotificationReceived`
   - `HandlePushNotificationTapped`
   - `HandleSilentPushNotification`
 > all of these methods receive `PushNotificationModel`.
 
-2. Add implementation for `IPushTokenStorageService`:
+2. Use default implementation(`PushTokenStorageService` which uses `IInternalSettings`) or add your own implementation for `IPushTokenStorageService`:
   - implement `PushToken` getter and setter to store the token in internal settings, for instance
 
 3. Add implementation for `IRemotePushNotificationsService`:
   - implement methods to send push token to the server and remove it from server
 
-4. Register your implementations in `Bootstrapper` (IPushNotificationsHandler, IPushTokenStorageService, IRemotePushNotificationsService)
+4. Register your implementations in `Bootstrapper` (IPushNotificationsHandler, IRemotePushNotificationsService), also register an implementation of ILogManager
+
+5. Register PushTokenStorageService or your implementation as IPushTokenStorageService in `Bootstrapper`; if you use default PushTokenStorageService then also register IInternalSettings implementation (possibly in platform projects)
 
 ### Optionally
 
