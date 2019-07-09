@@ -39,16 +39,19 @@
 1. Perform standard setup: Add Provisioning profile with Push Notifications capability and pass APNs certificates to the server-side
 
 2. Add implementation for `INotificationsPermissionsService`:
-implement `RequestNotificationsPermissions` method with toolkit `PermissionManager` for instance
 
-3. If needed add custom subclass of `PushNotificationParserIos` where you can:
+  * you can use default implementation `IosNotificationsPermissionsService`
+  * you can override `IosNotificationsPermissionsService` and provide custom authentication options as `RequiredAuthOptions`
+  * you can provide your own implementation of `INotificationsPermissionsService` with `RequestNotificationsPermissions` method using toolkit `PermissionManager` for instance
+
+3. If needed add custom subclass of `IosPushNotificationParser` where you can:
 
   * specify custom key for additional data part of the notification (stored as a peer for apps) - you will be able to handle it as you wish later, default key is `Data`;
   * specify custom way to obtain string type from notification, without it the type will always be an empty string, to do this you have the whole notification, the aps part and the additional data part
 
-4. Register your implementations in `Bootstrapper` (INotificationsPermissionsService, PushNotificationParserIos or your custom subclass as IPushNotificationParser)
+4. Register your implementations in `Bootstrapper` (INotificationsPermissionsService, IosPushNotificationParser or your custom subclass as IPushNotificationParser)
 
-5. Register `PushNotificationsServiceIos` as `IPushNotificationsService` in `Bootstrapper`
+5. Register `IosPushNotificationsService` as `IPushNotificationsService` in `Bootstrapper`
 
 6. In your `AppDelegate`
 
@@ -90,15 +93,15 @@ implement `RequestNotificationsPermissions` method with toolkit `PermissionManag
   * Provide styles for manually shown notifications (return PushNotificationStyles object, where you have to specify NotificationCompat.Style and may customize other properties like an icon, etc.)
   * Provide the type of the Activity which will be opened after tapping on the notification that was shown manually
 
-3. If needed add custom subclass of `PushNotificationParserDroid` where you can:
+3. If needed add custom subclass of `DroidPushNotificationParser` where you can:
 
   * specify custom key for additional data part of the notification (stored inside RemoteMessage.Data) - you will be able to handle it as you wish later, default key is Data;
   * specify custom keys for title and body if you have them inside RemoteMessage.Data instead of RemoteMessage's Notification part
   * specify custom way to obtain string type from notification, without it the type will always be an empty string, you will have to override two methods - one gives you IDictionary which is RemoteMessage.Data, the other gives you Bundle which stores everything that was in RemoteMessage.Data
 
-4. Register your implementations in `Bootstrapper` (INotificationsSettingsProvider, PushNotificationParserDroid or your custom subclass as IPushNotificationParser)
+4. Register your implementations in `Bootstrapper` (INotificationsSettingsProvider, DroidPushNotificationParser or your custom subclass as IPushNotificationParser)
 
-5. Register `PushNotificationsServiceDroid` as `IPushNotificationsService` in Bootstrapper
+5. Register `DroidPushNotificationsService` as `IPushNotificationsService` in Bootstrapper
 
 6. In your **MainApplication** in `OnCreate` method call _IPushNotificationsService_ method _Initialize_ with true value if you want to display foreground notifications in system notification center (does not apply to 'data' notifications), false otherwise
 
