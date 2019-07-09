@@ -120,6 +120,7 @@
 * [x] Use custom Logger inside library to log errors, etc.
 * [ ] iOS: working with notifications actions
 * [ ] iOS: working with badges
+* [ ] Android: update notification channels names when Locale changes
 * [ ] Android: check if more stylization for manually added notifications is needed +? add
 * [ ] Android: try to simplify setup flow
 * [ ] Create template project with setup for lib usage
