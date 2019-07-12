@@ -101,7 +101,7 @@
 <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/notification_color" />
 ```
 
-3. Add Mono.Android.Export to references (required to be able to identify if notifications are received in foreground)
+3. Add `Mono.Android.Export` to references (required to be able to identify if notifications are received in foreground)
 
 4. Add implementation for `INotificationsSettingsProvider`:
   * Provide a dictionary of Notification Channels ids and names for Android 8+, the importance for each channel id, the default channel id and a method that returns channel id for specific notification
@@ -138,4 +138,4 @@
 * [ ] Android: update notification channels names when Locale changes
 * [ ] Android: check if more stylization for manually added notifications is needed +? add
 * [ ] Android: try to simplify setup flow
-* [ ] Create template project with setup for lib usage
+* [ ] Create template project with setup for lib usage (possibly in WL)
