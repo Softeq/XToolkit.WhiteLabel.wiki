@@ -5,29 +5,29 @@ The list has been broken down into sections, some of which can be done in parall
 
 ### v2.0
 
-- ~~New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104~~
-- Push-Notifications library (need to upload to WL)
-- Review Common (interfaces)
-- Review [ObservableKeyGroupsCollection][0]
-- Clean up WL repo
+- [x] New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104
+- [ ] Push-Notifications library (need to upload to WL)
+- [ ] Review Common (interfaces)
+- [ ] Review [ObservableKeyGroupsCollection][0]
+- [ ] Clean up WL repo
 
 #### Playground
-- Migrate core functionality from WL Samples to the Playground
-- Review structure for the playground
+- [x] Migrate core functionality from WL Samples to the Playground
+- [x] Review structure for the playground
 
 #### Documentation
-- Documentation of common components ([documentation][2])
-- Host static documentation on WL Github Pages in separate (gh-pages) branch
+- [ ] Documentation of common components ([documentation][2])
+- [ ] Host static documentation on WL Github Pages in separate (gh-pages) branch
 
 #### Process
-- ~~Review WL Azure DevOps jobs~~
-- Add contribution guidelines (PR, issues templates) [(*)][3]
-- Create NuGet packages with the new version
+- [x] Review WL Azure DevOps jobs
+- [ ] Add contribution guidelines (PR, issues templates) [(*)][3]
+- [ ] Create NuGet packages with the new version
 
 ### Future
 
-- Add Symbols for NuGet packages [(*)][1]
-- Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
+- [ ] Add Symbols for NuGet packages [(*)][1]
+- [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
 
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [1]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
