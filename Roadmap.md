@@ -16,8 +16,8 @@ The list has been broken down into sections, some of which can be done in parall
 - [x] Review structure for the playground
 
 #### Documentation
-- [ ] Documentation of common components ([documentation][2])
-- [ ] Host static documentation on WL Github Pages in separate (gh-pages) branch
+- [x] Documentation of common components ([documentation][2])
+- [x] Host static documentation on WL Github Pages in separate (gh-pages) branch
 
 #### Process
 - [x] Review WL Azure DevOps jobs
