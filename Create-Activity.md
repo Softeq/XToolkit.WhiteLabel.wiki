@@ -1,5 +1,5 @@
 
-1. Create `MainPageActivity.cs` in `ApplicationName.Droid.Views`
+1. Create `MainPageActivity.cs` in `Views` folder of your Android project:
 
 ```cs
 [Activity]
