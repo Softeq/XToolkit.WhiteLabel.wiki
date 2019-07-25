@@ -27,7 +27,7 @@ public class AppDelegate : AppDelegateBase
         };
         Window.MakeKeyAndVisible();
 
-        var navigationService = Dependencies.Container.Resolve<IPageNavigationService>();
+        var navigationService = Dependencies.PageNavigationService;
         navigationService.Initialize(Window.RootViewController);
 
         // Entry point
