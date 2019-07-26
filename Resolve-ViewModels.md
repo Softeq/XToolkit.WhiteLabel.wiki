@@ -1,4 +1,4 @@
-WhiteLabel internal ViewLocators requires some rules for correct registration ViewModel-Page navigation.
+WhiteLabel internal ViewLocators requires some rules for correct registration ViewModel-UIPage navigation.
 
 ### Core
 
