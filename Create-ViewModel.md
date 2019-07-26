@@ -5,3 +5,5 @@ public class MainPageViewModel : ViewModelBase
 {
 }
 ```
+
+**Note:** Also see [Navigation Requirements](Navigation-Requirements)
