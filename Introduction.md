@@ -1,5 +1,3 @@
-## Introduction
-
 **WhiteLabel** is a modular, cross-platform MVVM framework from "lego" components for fast create powerful cross-platform mobile applications with Xamarin, based on [Softeq.XToolkit](https://github.com/Softeq/XToolkit). It supports Xamarin.iOS, Xamarin.Android.
 
 The high-level features that WhiteLabel provides you with are:
