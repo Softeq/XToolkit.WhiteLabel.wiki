@@ -1,3 +1,6 @@
+Firsterful see [Navigation Requirements](Navigation-Requirements)
+
+---
 
 1. Create `MainPageActivity.cs` in `Views` folder of your Android project:
 
