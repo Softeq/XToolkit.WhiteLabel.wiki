@@ -7,9 +7,9 @@ The list has been broken down into sections, some of which can be done in parall
 
 - [x] New ImagePicker: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104
 - [x] Push-Notifications library (need to upload to WL)
-- [ ] Review Common (interfaces)
+- [x] Review Common (interfaces)
 - [ ] Review [ObservableKeyGroupsCollection][0]
-- [ ] Clean up WL repo
+- [x] Clean up WL repo
 
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
@@ -26,7 +26,7 @@ The list has been broken down into sections, some of which can be done in parall
 
 ### Future
 
-- [ ] Create NuGet for Push-Notifications library
+- [x] Create NuGet for Push-Notifications library
 - [ ] Add Symbols for NuGet packages [(*)][1]
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
 
