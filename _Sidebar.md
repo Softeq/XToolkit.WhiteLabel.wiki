@@ -5,7 +5,7 @@
 - [Roadmap](Roadmap)
 
 ### Start
-- [Quick Start](Quick-Start)
+
 - [Get Started](Get-Started)
   - [Configure iOS](Configure-iOS)
   - [Configure Android](Configure-Android)
