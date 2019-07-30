@@ -13,3 +13,9 @@ Before starting you have to have three projects.
 - [Create ViewModel](Create-ViewModel)
 
 
+### More
+
+- Create BottomTabs navigation (see Playground)
+- Create dialogs  (see Playground)
+
+
