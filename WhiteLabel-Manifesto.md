@@ -1,9 +1,3 @@
-### What is WhiteLabel?
-
-It’s component based MVVM+ framework for build fully native mobile applications for iOS and Android with Xamarin. 
-
-Light and flexible what allowing to create modular applications, where each module is a WhiteLabel based.
-
 ### Motivation 
 
 TODO
