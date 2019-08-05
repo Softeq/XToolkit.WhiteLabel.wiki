@@ -1,3 +1,5 @@
+## Resource files
+
 Resources file names are written in __lowercase_underscore__.
 
 ### Drawable files
@@ -63,9 +65,11 @@ A good practice is to not include the word `menu` as part of the name because th
 
 Resource files in the values folder should be __plural__, e.g. `strings.xml`, `styles.xml`, `colors.xml`, `dimens.xml`, `attrs.xml`.
 
-### Identificators
+## IDs
 
-`<module>_<page-type-prefix>_<>`
+Resource IDs and names are written in __lowercase_underscore__.
+
+Naming pattern: `@+id/<module>_<layout>_<element_name>_<element_type>`
 
 Sample                           | Description
 ---------------------------------|----------------
@@ -73,7 +77,9 @@ Sample                           | Description
 `@+id/fragment_details_name_txt` | `EditText` for Name from DetailsPageFragment.
 `@+id/dialog_new_item_save_btn`  | `Button` for Save from NewItemDialog.
 `@+id/item_person_name_lbl`      | `TextView` for Name Person from list item.
-`@+id/notifications_activity_settings_camera_swt` | `TextView` for Name Person from list item.
+`@+id/notifications_activity_settings_camera_cb` | `CheckBox` for Camera from Settings page from Notifications module.
+
+Common controls prefix mapping:
 
 Prefix| Controls
 ------|----------
@@ -82,7 +88,13 @@ lbl   | TextView
 txt   | EditText
 lst   | ListView, RecyclerView
 
+For other controls use the short form:
 
-### Resources
+Prefix| Controls
+------|----------
+cb    | CheckBox
+ll    | LinearLayout
+rl    | RelativeLayout
+pb    | ProgressBar
+ 
 
-- [Android Guidelines](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
