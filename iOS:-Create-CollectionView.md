@@ -1,3 +1,4 @@
+> This page actual for WL v2.0.0-beta2
 
 1. Create empty CollectionViewCell
 2. Add inheritance of `BindableCollectionViewCell<TViewModel>`
