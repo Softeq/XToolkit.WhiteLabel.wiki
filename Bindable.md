@@ -7,3 +7,47 @@
 Each `Bindable*` view must provide a contract to add bindings safe, such as `SetBindings()` method.
 
 // TODO:
+
+## Create custom View contains Bindings
+
+Need to implement `IBindable` interface.
+
+Basic:
+```cs
+public class CustomView : AnyPlatformUIObject, IBindable
+{
+    public CustomView()
+    {
+        Bindings = new List<Binding>();
+    }
+
+    public object DataContext { get; set; }
+
+    public List<Binding> Bindings { get; }
+
+    public virtual void SetBindings()
+    {
+        // set your bindings here
+    }
+}
+```
+
+Add ViewModel property for typed DataContext:
+```cs
+protected TViewModel ViewModel => (TViewModel) DataContext;
+```
+
+Can be setup:
+```cs
+var view = new CustomView<My>();
+
+```
+
+Add using:
+`using Softeq.XToolkit.Bindings.Extensions;`
+
+Use extention methods:
+```cs
+view.SetDataContext(default(TViewModel));
+```
+
