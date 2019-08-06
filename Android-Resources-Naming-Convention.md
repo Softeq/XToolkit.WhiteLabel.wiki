@@ -63,7 +63,18 @@ A good practice is to not include the word `menu` as part of the name because th
 
 ### Values files
 
-Resource files in the values folder should be __plural__, e.g. `strings.xml`, `styles.xml`, `colors.xml`, `dimens.xml`, `attrs.xml`.
+Resource files in the values folder should be __plural__:
+
+File          | Description
+--------------|-------------
+`strings.xml` | Strings
+`colors.xml`  | Colors
+`dimens.xml`  | Sizes
+`attrs.xml`   | Custom attributes
+`themes.xml`  | Theme & ThemeOverlay
+`styles.xml`  | Widget styles
+`shape.xml`   | ShapeAppearance
+`motion.xml`  | Animations styles
 
 ## IDs
 
