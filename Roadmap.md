@@ -42,6 +42,7 @@ Road to Divine
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance)
 - [ ] Replace some functionality to [Xamarin.Essentials][4]
+- [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance)
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
 - [ ] Add contribution guidelines (PR, issues templates) [(*)][3]
