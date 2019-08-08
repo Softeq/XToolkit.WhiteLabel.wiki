@@ -24,7 +24,7 @@ Goals: Stability, Extensibility, Portability
 - [ ] More samples for display collections and bindings
 - [ ] Dialogs (with styles)
 - [ ] ImagePickerService
-- [ ] Empty screen for playing
+- [x] Empty screen for playing
 - [ ] iOS: Navigation without Auto Layout
 
 #### Documentation
