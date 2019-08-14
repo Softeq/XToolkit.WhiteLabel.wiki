@@ -13,7 +13,7 @@ Goals: Stability, Extensibility, Portability
 - [x] Clean up WL repo
 - [ ] Review [ObservableKeyGroupsCollection][0]
 - [ ] Resolve critical/major [issues][issues]
-- [ ] iOS: Add `BindableUITableView`, `BindableGroupedUITableView`
+- [x] iOS: Add `BindableUITableView`, `BindableGroupedUITableView`
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup
 - [ ] WL: Improve error understanding during the setup
