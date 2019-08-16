@@ -14,6 +14,7 @@ Goals: Stability, Extensibility, Portability
 - [ ] Review [ObservableKeyGroupsCollection][0]
 - [ ] Resolve critical/major [issues][issues]
 - [x] iOS: Add `BindableUITableView`, `BindableGroupedUITableView`
+- [ ] Android: Add `BindableGroupRecyclerViewAdapter`
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup
 - [ ] WL: Improve error understanding during the setup
@@ -26,6 +27,7 @@ Goals: Stability, Extensibility, Portability
 - [ ] ImagePickerService
 - [x] Empty screen for playing
 - [ ] iOS: Navigation without Auto Layout
+- [ ] iOS: Add sample for [GestureBehaviours][gestures]
 
 #### Documentation
 - [x] Documentation of common components ([API documentation][api-doc])
@@ -55,3 +57,4 @@ Road to Divine
 [5]: https://github.com/Softeq/XToolkit.WhiteLabel/pull/104
 [issues]: https://github.com/Softeq/XToolkit.WhiteLabel/issues
 [mt]: https://docs.microsoft.com/en-us/dotnet/standard/library-guidance/cross-platform-targeting#multi-targeting
+[gestures]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/725cf71133b46cb9492659117102128a876db6c0/Softeq.XToolkit.Bindings.iOS/Gestures/BehaviourExtensions.cs#L10
