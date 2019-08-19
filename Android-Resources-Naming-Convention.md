@@ -94,10 +94,11 @@ Common controls prefix mapping:
 
 Prefix| Controls
 ------|----------
-btn   | Button
+btn   | Button, ImageButton
 lbl   | TextView
 txt   | EditText
 lst   | ListView, RecyclerView
+img   | ImageView
 
 For other controls use the short form:
 
