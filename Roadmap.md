@@ -11,10 +11,10 @@ Goals: Stability, Extensibility, Portability
 - [x] Push-Notifications library
 - [x] Review Common (interfaces)
 - [x] Clean up WL repo
-- [ ] Review [ObservableKeyGroupsCollection][0]
+- [ ] Review [ObservableKeyGroupsCollection][0] #170
 - [ ] Resolve critical/major [issues][issues]
-- [x] iOS: Add `BindableUITableView`, `BindableGroupedUITableView`
-- [ ] Android: Add `BindableGroupRecyclerViewAdapter`
+- [ ] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` #166
+- [ ] Android: Add `BindableGroupRecyclerViewAdapter` #166
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup
 - [ ] WL: Improve error understanding during the setup
@@ -22,7 +22,7 @@ Goals: Stability, Extensibility, Portability
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
 - [x] Review structure for the playground
-- [ ] More samples for display collections and bindings
+- [ ] More samples for display collections and bindings #166
 - [ ] Dialogs (with styles)
 - [ ] ImagePickerService
 - [x] Empty screen for playing
