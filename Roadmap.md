@@ -11,10 +11,10 @@ Goals: Stability, Extensibility, Portability
 - [x] Push-Notifications library
 - [x] Review Common (interfaces)
 - [x] Clean up WL repo
-- [ ] Review [ObservableKeyGroupsCollection][0] #170
+- [x] Review [ObservableKeyGroupsCollection][0] #170
 - [ ] Resolve critical/major [issues][issues] #174
-- [ ] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` #166
-- [ ] Android: Add `BindableGroupRecyclerViewAdapter` #166
+- [x] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` #166
+- [x] Android: Add `BindableGroupRecyclerViewAdapter` #166
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup
 - [ ] WL: Improve error understanding during the setup
@@ -23,7 +23,7 @@ Goals: Stability, Extensibility, Portability
 - [x] Migrate core functionality from WL Samples to the Playground
 - [x] Review structure for the playground
 - [x] Empty screen for playing
-- [ ] More samples for display collections and bindings #166
+- [x] More samples for display collections and bindings #166
 - [ ] Dialogs (with styles)
 - [ ] ImagePickerService
 - [ ] iOS: Navigation without Auto Layout
@@ -43,7 +43,7 @@ Road to Divine
 
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance)
-- [ ] Replace some functionality to [Xamarin.Essentials][4]
+- [ ] Replace some functionality to [Xamarin.Essentials][4] #167
 - [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance)
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
