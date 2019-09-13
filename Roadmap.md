@@ -12,9 +12,10 @@ Goals: Stability, Extensibility, Portability
 - [x] Review Common (interfaces)
 - [x] Clean up WL repo
 - [x] Review [ObservableKeyGroupsCollection][0] #170
-- [ ] Resolve critical/major [issues][issues] #174
+- [x] Resolve critical/major [issues][issues] #174
 - [x] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` #166
 - [x] Android: Add `BindableGroupRecyclerViewAdapter` #166
+- [x] Restore states for Activity/Fragmens
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup
 - [ ] WL: Improve error understanding during the setup
