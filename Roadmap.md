@@ -11,20 +11,20 @@ Goals: Stability, Extensibility, Portability
 - [x] Push-Notifications library
 - [x] Review Common (interfaces)
 - [x] Clean up WL repo
-- [x] Review [ObservableKeyGroupsCollection][0] #170
-- [x] Resolve critical/major [issues][issues] #174
-- [x] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` #166
-- [x] Android: Add `BindableGroupRecyclerViewAdapter` #166
+- [x] Review [ObservableKeyGroupsCollection][0] [#170][170]
+- [x] Resolve critical/major [issues][issues] [#174][174]
+- [x] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` [#166][166]
+- [x] Android: Add `BindableGroupRecyclerViewAdapter` [#166][166]
 - [x] Restore states for Activity/Fragmens
 - [ ] Android: Add implementation for custom views
-- [ ] WL: Simplify setup
+- [ ] WL: Simplify setup [#183][183]
 - [ ] WL: Improve error understanding during the setup
 
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
 - [x] Review structure for the playground
 - [x] Empty screen for playing
-- [x] More samples for display collections and bindings #166
+- [x] More samples for display collections and bindings [#166][166]
 - [ ] Dialogs (with styles)
 - [ ] Sample for `ImagePickerService`
 - [ ] iOS: Navigation without Auto Layout
@@ -44,7 +44,7 @@ Road to Divine
 
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance)
-- [ ] Replace some functionality to [Xamarin.Essentials][4] #167
+- [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance)
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
@@ -59,3 +59,8 @@ Road to Divine
 [issues]: https://github.com/Softeq/XToolkit.WhiteLabel/issues
 [mt]: https://docs.microsoft.com/en-us/dotnet/standard/library-guidance/cross-platform-targeting#multi-targeting
 [gestures]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/725cf71133b46cb9492659117102128a876db6c0/Softeq.XToolkit.Bindings.iOS/Gestures/BehaviourExtensions.cs#L10
+[166]: https://github.com/Softeq/XToolkit.WhiteLabel/issues/166
+[167]: https://github.com/Softeq/XToolkit.WhiteLabel/issues/167
+[170]: https://github.com/Softeq/XToolkit.WhiteLabel/issues/170
+[174]: https://github.com/Softeq/XToolkit.WhiteLabel/issues/174
+[183]: https://github.com/Softeq/XToolkit.WhiteLabel/issues/183
