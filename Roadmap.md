@@ -26,7 +26,7 @@ Goals: Stability, Extensibility, Portability
 - [x] Empty screen for playing
 - [x] More samples for display collections and bindings #166
 - [ ] Dialogs (with styles)
-- [ ] ImagePickerService
+- [ ] Sample for `ImagePickerService`
 - [ ] iOS: Navigation without Auto Layout
 - [ ] iOS: Add sample for [GestureBehaviours][gestures]
 
@@ -45,10 +45,10 @@ Road to Divine
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance)
 - [ ] Replace some functionality to [Xamarin.Essentials][4] #167
-- [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance)
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
+- [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance)
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
-- [ ] Add contribution guidelines (PR, issues templates) [(*)][3]
+- [x] Add contribution guidelines (PR, issues templates) [(*)][3]
 
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [nuget-symbol]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
