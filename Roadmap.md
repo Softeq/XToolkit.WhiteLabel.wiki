@@ -19,6 +19,7 @@ Goals: Stability, Extensibility, Portability
 - [ ] Android: Add implementation for custom views
 - [ ] WL: Simplify setup [#183][183]
 - [ ] WL: Improve error understanding during the setup
+- [ ] iOS: Extending bindable sources for more customization (cells naming, cells height) [improves/ios-view-sources](https://github.com/Softeq/XToolkit.WhiteLabel/tree/improves/ios-view-sources)
 
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
@@ -26,7 +27,7 @@ Goals: Stability, Extensibility, Portability
 - [x] Empty screen for playing
 - [x] More samples for display collections and bindings [#166][166]
 - [ ] Dialogs (with styles)
-- [ ] Sample for `ImagePickerService`
+- [x] Sample for `ImagePickerService`
 - [ ] iOS: Navigation without Auto Layout
 - [ ] iOS: Add sample for [GestureBehaviours][gestures]
 
@@ -41,7 +42,8 @@ Goals: Stability, Extensibility, Portability
 ### Future
 
 Road to Divine
-
+- [x] Add Connectivity library 
+- [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
 - [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
