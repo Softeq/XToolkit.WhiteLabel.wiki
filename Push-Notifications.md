@@ -139,4 +139,4 @@
 * [ ] Android: check if more stylization for manually added notifications is needed +? add
 * [ ] Android: try to simplify setup flow
 * [ ] Create template project with setup for lib usage (possibly in WL)
-* [ ] Update Firebase to the latest package version.
+* [x] Update Firebase to the latest package version.
