@@ -65,7 +65,7 @@
 7. In your `AppDelegate`
 
   * In `FinishedLaunching` method call `IPushNotificationsService` method `Initialize` with true value if you want to display foreground notifications in system notification center, `false` otherwise
-  * Override `RegisteredForRemoteNotifications` method and call `IPushNotificationsService` method `OnRegisteredForPushNotifications` with `deviceToken.Description`
+  * Override `RegisteredForRemoteNotifications` method and call `IPushNotificationsService` method `OnRegisteredForPushNotifications` with `deviceToken.AsString()`
   * Override `FailedToRegisterForRemoteNotifications` method and call `IPushNotificationsService` method `OnFailedToRegisterForPushNotifications` with `error.Description`
 
 8. Additionally if needed you can add to your `Info.plist` UIBackgroundModes `remote-notification`
