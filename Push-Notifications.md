@@ -13,6 +13,7 @@
   - `HandleSilentPushNotification`
 > all of these methods receive `PushNotificationModel`.
   - `OnPushRegistrationCompleted` has parameters showing if registration was completed in system and on server, you can handle it additionally if needed
+  - `HandleInvalidPushNotification` allows you to handle errors during notification parsing, it contains an Exception and a raw notification object
 
 3. Use default implementation(`PushTokenStorageService` which uses `IInternalSettings`) or add your own implementation for `IPushTokenStorageService` which:
   - implements `PushToken` getter and setter to store the token in internal settings, for instance
@@ -37,6 +38,8 @@
 
 - When you want to clear notifications in notification center call `IPushNotificationsService` method `ClearAllNotifications`
 
+- When you want to manually set a value for app badge call `SetBadgeNumber` with required value (NOTE: implemented on iOS only for now)
+
 ## iOS
 
 ### Setup
@@ -58,17 +61,20 @@
   * specify custom key for additional data part of the notification (stored as a peer for apps) - you will be able to handle it as you wish later, default key is `Data`;
   * specify custom way to obtain string type from notification, without it the type will always be an empty string, to do this you have the whole notification, the aps part and the additional data part
 
-5. Register your implementations in `Bootstrapper` (INotificationsPermissionsService, IosPushNotificationParser or your custom subclass as IPushNotificationParser)
+5. If you want to register some categories for your notifications (with or without actions), add an implementation for `INotificationCategoriesProvider`. Default implementation `IosNotificationCategoriesProvider` does not contain any categories but provides helper methods for simplified actions and categories setup so you can override it to set up your categories.
+
+5. Register your implementations in `Bootstrapper` (INotificationsPermissionsService, IosPushNotificationParser or your custom subclass as IPushNotificationParser, IosNotificationCategoriesProvider if you do not need to work with categories or your custom subclass if you do need to specify some categories as INotificationCategoriesProvider)
 
 6. Register `IosPushNotificationsService` as `IPushNotificationsService` in `Bootstrapper`
 
 7. In your `AppDelegate`
 
-  * In `FinishedLaunching` method call `IPushNotificationsService` method `Initialize` with true value if you want to display foreground notifications in system notification center, `false` otherwise
+  * In `FinishedLaunching` method call `IPushNotificationsService` method `Initialize` with `ForegroundNotificationOptions.ShowWithBadge` value if you want to display foreground notifications in system notification center and update badge value from notification as well, `ForegroundNotificationOptions.Show` value if you want to display foreground notifications in system notification center but not to update badge value from notification, `ForegroundNotificationOptions.DoNotShow` if you do not want to display foreground notifications in system notification center
   * Override `RegisteredForRemoteNotifications` method and call `IPushNotificationsService` method `OnRegisteredForPushNotifications` with `deviceToken.AsString()`
   * Override `FailedToRegisterForRemoteNotifications` method and call `IPushNotificationsService` method `OnFailedToRegisterForPushNotifications` with `error.Description`
+  * If you want to receive silent push notifications override `DidReceiveRemoteNotification(with completionHandler)` method and call `IPushNotificationsService` method `OnMessageReceived` with `userInfo` and any value as second parameter. Do not forget to invoke completionHandler. (Make sure that `aps` in notification payload contains `content-available:1` and does not contain `alert`, `sound` or `badge` keys)
 
-8. Additionally if needed you can add to your `Info.plist` UIBackgroundModes `remote-notification`
+8. Additionally if needed (for silent push notifications) you can add to your `Info.plist` UIBackgroundModes `remote-notification`
 
 ## Android
 
@@ -118,17 +124,19 @@
 
 7. Register `DroidPushNotificationsService` as `IPushNotificationsService` in Bootstrapper
 
-8. In your **MainApplication** in `OnCreate` method call _IPushNotificationsService_ method _Initialize_ with true value if you want to display foreground notifications in system notification center (does not apply to 'data' notifications), false otherwise
+8. In your **MainApplication** in `OnCreate` method call _IPushNotificationsService_ method _Initialize_ with `ForegroundNotificationOptions.Show` value if you want to display foreground notifications in system notification center, `ForegroundNotificationOptions.DoNotShow` otherwise
 
 9. In your starting **activity** `OnCreate` check if _Intent?.Extras_ are not null and contain push notifications data (you can check your custom data key for instance) and call _IPushNotificationsService_ method `OnMessageTapped(extras)` in this case (might require a delay or passing forward and calling OnMessageTapped later)
 
 # To Improve:
 
 * [ ] Fix TODOs
-* [ ] iOS: Check silent push notifications (might require additional callback)
+* [x] iOS: Check silent push notifications (might require additional callback)
 * [ ] iOS: Handle user changing permissions in settings
-* [ ] iOS: working with notifications actions
-* [ ] iOS: working with badges
+* [x] iOS: working with notifications actions
+* [x] iOS: working with badges
+* [ ] Android: working with badges
+* [ ] Android: working with notifications actions
 * [ ] Android: update notification channels names when Locale changes
 * [ ] Android: check if more stylization for manually added notifications is needed +? add
 * [ ] Android: try to simplify setup flow
