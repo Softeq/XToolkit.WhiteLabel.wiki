@@ -17,9 +17,9 @@ Goals: Stability, Extensibility, Portability
 - [x] Android: Add `BindableGroupRecyclerViewAdapter` [#166][166]
 - [x] Restore states for Activity/Fragmens
 - [ ] Android: Add implementation for custom views
-- [ ] WL: Simplify setup [#183][183]
+- [x] WL: Simplify setup [#183][183]
 - [ ] WL: Improve error understanding during the setup
-- [ ] iOS: Extending bindable sources for more customization (cells naming, cells height) [improves/ios-view-sources](https://github.com/Softeq/XToolkit.WhiteLabel/tree/improves/ios-view-sources)
+- [x] iOS: Extending bindable sources for more customization (cells naming, cells height) [improves/ios-view-sources](https://github.com/Softeq/XToolkit.WhiteLabel/tree/improves/ios-view-sources)
 
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
@@ -46,6 +46,7 @@ Road to Divine
 - [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
 - [x] Create NuGet for Push-Notifications library
 - [ ] Move to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
+- [ ] Move to C#8
 - [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (investigated by YP)
