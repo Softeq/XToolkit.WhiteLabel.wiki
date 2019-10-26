@@ -16,19 +16,20 @@ Goals: Stability, Extensibility, Portability
 - [x] iOS: Add `BindableTableViewSource`, `BindableGroupedTableViewSource` [#166][166]
 - [x] Android: Add `BindableGroupRecyclerViewAdapter` [#166][166]
 - [x] Restore states for Activity/Fragmens
-- [ ] Android: Add implementation for custom views
 - [x] WL: Simplify setup [#183][183]
-- [ ] WL: Improve error understanding during the setup
 - [x] iOS: Extending bindable sources for more customization (cells naming, cells height) [improves/ios-view-sources](https://github.com/Softeq/XToolkit.WhiteLabel/tree/improves/ios-view-sources)
+- [x] Add Connectivity library 
+- [x] Create NuGet for Push-Notifications library
+- [ ] WL: Improve error understanding during the setup
 
 #### Playground
 - [x] Migrate core functionality from WL Samples to the Playground
 - [x] Review structure for the playground
 - [x] Empty screen for playing
 - [x] More samples for display collections and bindings [#166][166]
-- [ ] Dialogs (with styles)
+- [x] Dialogs (with styles)
 - [x] Sample for `ImagePickerService`
-- [ ] iOS: Navigation without Auto Layout
+- [x] iOS: Navigation without Auto Layout
 - [ ] iOS: Add sample for [GestureBehaviours][gestures]
 
 #### Documentation
@@ -37,21 +38,22 @@ Goals: Stability, Extensibility, Portability
 
 #### Process
 - [x] Review WL Azure DevOps jobs
+- [x] Add contribution guidelines (PR, issues templates) [(*)][3]
 - [ ] Create NuGet packages with the new version
 
 ### Future
 
 Road to Divine
-- [x] Add Connectivity library 
+
+- [ ] Android: Add implementation for custom views
 - [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
-- [x] Create NuGet for Push-Notifications library
-- [ ] Move to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
+- [ ] Discuss moving to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
 - [ ] Move to C#8
+- [ ] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/)
 - [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
-- [ ] Replace `IJsonSerializer` to the [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (investigated by YP)
+- [ ] Investigate of migration to [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (`IJsonSerializer`) (investigated by YP)
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
-- [x] Add contribution guidelines (PR, issues templates) [(*)][3]
 
 [0]: https://github.com/Softeq/XToolkit.WhiteLabel/blob/master/Softeq.XToolkit.Common/Collections/ObservableKeyGroupsCollection.cs
 [nuget-symbol]: https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg
