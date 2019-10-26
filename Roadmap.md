@@ -49,7 +49,7 @@ Road to Divine
 - [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
 - [ ] Discuss moving to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
 - [ ] Move to C#8
-- [ ] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/)
+- [ ] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/) (`FragmentFactory`, `FragmentContainerView`)
 - [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Investigate of migration to [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (`IJsonSerializer`) (investigated by YP)
