@@ -16,7 +16,6 @@
 
 ### Features
 - [Page Navigation Service](Page-Navigation-Service)
-- [Permissions](Permissions)
 
 ### [Components](XToolkit-Components)
 - [Common](XToolkit.Common)
