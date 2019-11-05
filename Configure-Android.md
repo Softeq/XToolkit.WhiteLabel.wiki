@@ -59,10 +59,9 @@ public class CustomBootstrapper : DroidBootstrapper
     {
         base.ConfigureIoc(builder);
 
-        builder.Singleton<JsonSerializer, IJsonSerializer>();
-        builder.Singleton<ConsoleLogManager, ILogManager>();
-        builder.Singleton<PageNavigationService, IPageNavigationService>();
-        builder.Singleton<BackStackManager, IBackStackManager>();
+        builder.Singleton<JsonSerializer, IJsonSerializer>(); // for save states
+
+        // you can register any dependencies here
     }
 }
 ```
