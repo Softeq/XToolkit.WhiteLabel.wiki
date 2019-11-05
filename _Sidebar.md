@@ -22,5 +22,6 @@
 ### [Components](XToolkit-Components)
 - [Common](XToolkit.Common)
 - [Bindings](XToolkit.Bindings)
+- [PushNotifications](XToolkit.PushNotifications)
 - [WhiteLabel.Droid](WhiteLabel.Droid)
 - [WhiteLabel.iOS](WhiteLabel.iOS)
