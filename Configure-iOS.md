@@ -56,9 +56,7 @@ public class CustomBootstrapper : IosBootstrapper
     {
         base.ConfigureIoc(builder);
 
-        builder.Singleton<PageNavigationService, IPageNavigationService>();
-        builder.Singleton<ConsoleLogManager, ILogManager>();
-        builder.Singleton<BackStackManager, IBackStackManager>();
+        // you can register any dependencies here
     }
 }
 ```
