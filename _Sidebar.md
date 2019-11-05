@@ -18,9 +18,9 @@
 - [Page Navigation Service](Page-Navigation-Service)
 
 ### [Components](XToolkit-Components)
-- [Common](XToolkit.Common)
-- [Bindings](XToolkit.Bindings)
-- [Permissions](XToolkit.Permissions)
-- [PushNotifications](XToolkit.PushNotifications)
+- [Common](XToolkit-Common)
+- [Bindings](XToolkit-Bindings)
+- [Permissions](XToolkit-Permissions)
+- [PushNotifications](XToolkit-PushNotifications)
 - [WhiteLabel.Droid](WhiteLabel.Droid)
 - [WhiteLabel.iOS](WhiteLabel.iOS)
