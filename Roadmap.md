@@ -30,7 +30,7 @@ Goals: Stability, Extensibility, Portability
 - [x] Dialogs (with styles)
 - [x] Sample for `ImagePickerService`
 - [x] iOS: Navigation without Auto Layout
-- [ ] iOS: Add sample for [GestureBehaviours][gestures]
+- [x] iOS: Add sample for [GestureBehaviours][gestures] [#216](https://github.com/Softeq/XToolkit.WhiteLabel/pull/216)
 
 #### Documentation
 - [x] Documentation of common components ([API documentation][api-doc])
@@ -39,17 +39,17 @@ Goals: Stability, Extensibility, Portability
 #### Process
 - [x] Review WL Azure DevOps jobs
 - [x] Add contribution guidelines (PR, issues templates) [(*)][3]
-- [ ] Create NuGet packages with the new version
+- [x] Create NuGet packages with the new version
 
 ### Future
 
 Road to Divine
 
-- [ ] Android: Add implementation for custom views
-- [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
+- [ ] [#213](https://github.com/Softeq/XToolkit.WhiteLabel/pull/213) Move to C#8
+- [ ] (in progress) Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
 - [ ] Discuss moving to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
-- [ ] Move to C#8
 - [ ] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/) (`FragmentFactory`, `FragmentContainerView`)
+- [ ] Android: Add implementation for custom views
 - [ ] Replace some functionality to [Xamarin.Essentials][4] [#167][167]
 - [ ] Add Symbols for NuGet packages [(*)][nuget-symbol] (MS OS library guidance)
 - [ ] Investigate of migration to [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (`IJsonSerializer`) (investigated by YP)
