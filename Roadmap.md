@@ -45,8 +45,8 @@ Goals: Stability, Extensibility, Portability
 
 Road to Divine
 
-- [ ] [#213](https://github.com/Softeq/XToolkit.WhiteLabel/pull/213) Move to C#8
-- [ ] (in progress) Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote)
+- [ ] Move to C#8 [#213](https://github.com/Softeq/XToolkit.WhiteLabel/pull/213)
+- [ ] Add Remove library [feature/remote](https://github.com/Softeq/XToolkit.WhiteLabel/tree/feature/remote) (in progress)
 - [ ] Discuss moving to [Multi-targeting][mt] (MS OS library guidance) (investigated by YP)
 - [ ] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/) (`FragmentFactory`, `FragmentContainerView`)
 - [ ] Android: Add implementation for custom views
