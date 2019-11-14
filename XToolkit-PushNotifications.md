@@ -116,7 +116,7 @@
   * Provide styles for manually shown notifications (return PushNotificationStyles object, where you have to specify NotificationCompat.Style and may customize other properties like an icon, etc.)
   * If needed add more customization of notification (like adding actions) in `CustomizeNotificationBuilder `
   * Provide the type of the Activity which will be opened after tapping on the notification that was shown manually and if parent stack needs to be created for it
-  * Additionally you can use helper methods from `NotificationActionsHelper ` to work with actions and from `NotificationChannelsHelper ` if you need to manage channel groups or notification channels that reflect user choices
+  * Additionally you can use helper methods from `NotificationActionsHelper` to work with actions and from `NotificationChannelsHelper` if you need to manage channel groups or notification channels that reflect user choices
 
 5. If needed add custom subclass of `DroidPushNotificationParser` where you can:
 
