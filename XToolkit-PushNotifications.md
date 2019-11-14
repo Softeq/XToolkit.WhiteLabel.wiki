@@ -14,6 +14,7 @@
 > all of these methods receive `PushNotificationModel`.
   - `OnPushRegistrationCompleted` has parameters showing if registration was completed in system and on server, you can handle it additionally if needed
   - `HandleInvalidPushNotification` allows you to handle errors during notification parsing, it contains an Exception and a raw notification object
+  - `OnPushPermissionsRequestCompleted ` is relevant for iOS platform only and allows you to analyze user reaction to notifications permission request (registration will be performed in any case)
 
 3. Use default implementation(`PushTokenStorageService` which uses `IInternalSettings`) or add your own implementation for `IPushTokenStorageService` which:
   - implements `PushToken` getter and setter to store the token in internal settings, for instance
@@ -38,7 +39,7 @@
 
 - When you want to clear notifications in notification center call `IPushNotificationsService` method `ClearAllNotifications`
 
-- When you want to manually set a value for app badge call `SetBadgeNumber` with required value (NOTE: implemented on iOS only for now)
+- When you want to manually set a value for app badge call `SetBadgeNumber` with required value (NOTE: on Android https://github.com/wcoder/ShortcutBadger is used and not all devices are supported)
 
 ## iOS
 
@@ -109,10 +110,13 @@
 
 3. Add `Mono.Android.Export` to references (required to be able to identify if notifications are received in foreground)
 
-4. Add implementation for `INotificationsSettingsProvider`:
+4. Add implementation for `INotificationsSettingsProvider` (they will be applied for manually shown notifications - all data 'notifications' and foreground 'notification' notifications):
   * Provide a dictionary of Notification Channels ids and names for Android 8+, the importance for each channel id, the default channel id and a method that returns channel id for specific notification
+  * If needed provide additional configuration for each notification channel before it's registered (for instance, create and set a group) in `ConfigureNotificationChannel `
   * Provide styles for manually shown notifications (return PushNotificationStyles object, where you have to specify NotificationCompat.Style and may customize other properties like an icon, etc.)
-  * Provide the type of the Activity which will be opened after tapping on the notification that was shown manually
+  * If needed add more customization of notification (like adding actions) in `CustomizeNotificationBuilder `
+  * Provide the type of the Activity which will be opened after tapping on the notification that was shown manually and if parent stack needs to be created for it
+  * Additionally you can use helper methods from `NotificationActionsHelper ` to work with actions and from `NotificationChannelsHelper ` if you need to manage channel groups or notification channels that reflect user choices
 
 5. If needed add custom subclass of `DroidPushNotificationParser` where you can:
 
@@ -131,16 +135,16 @@
 # To Improve:
 
 * [ ] Fix TODOs
-* [x] iOS: Check silent push notifications (might require additional callback)
-* [ ] iOS: Handle user changing permissions in settings
-* [x] iOS: working with notifications actions
-* [x] iOS: working with badges
-* [ ] Android: working with badges
-* [ ] Android: working with notifications actions
-* [ ] Android: update notification channels names when Locale changes
-* [ ] Android: check if more stylization for manually added notifications is needed +? add
 * [ ] Android: try to simplify setup flow
 * [ ] Create template project with setup for lib usage (possibly in WL)
+* [x] iOS: Check silent push notifications (might require additional callback)
+* [x] iOS: Handle user changing permissions in settings
+* [x] iOS: working with notifications actions
+* [x] iOS: working with badges
+* [x] Android: working with badges
+* [x] Android: working with notifications actions
+* [x] Android: update notification channels names when Locale changes
+* [x] Android: check if more stylization for manually added notifications is needed +? add
 * [x] Possibly get rid of PushTokenStorageService (make it inside library)
 * [x] Remove or rework copy of SafeTaskWrapper
 * [x] Make Permissions service inside library + allow setting authorization options (UNAuthorizationOptions)
