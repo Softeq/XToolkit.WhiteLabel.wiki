@@ -74,7 +74,7 @@ linkSpan.SetCommand(nameof(linkSpan.Clicked), ViewModel.ClickHereCommand);
 
 ## Collections
 
-More details: [iOS & Android Collections](../iOS-&-Android-Collections)
+More details: [iOS & Android Collections](./iOS-&-Android-Collections)
 
 - .
 - .
