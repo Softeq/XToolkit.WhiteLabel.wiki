@@ -4,7 +4,7 @@ Bindings provide a powerful and simple approach to use Mvvm in your applications
 
 ## Bindings
 
-`Bind` - an extension method that provides for any views that implement the interface `IBindingsOwner` (more details: [Bindable](../Bindable))
+`Bind` - an extension method that provides for any views that implement the interface `IBindingsOwner` (more details: [Bindable](./Bindable))
 
 XToolkit Bindings supports three types of bindings: `OneTime`, `OneWay`, `TwoWay`
 
