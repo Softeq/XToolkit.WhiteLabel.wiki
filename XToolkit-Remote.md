@@ -1,5 +1,3 @@
-# XToolkit Remote
-
 ## Overview
 
 An opinionated HTTP library for Mobile Development. It provides a common way to make HTTP requests. It helps you to write more efficient code in mobile and desktop applications written in C#.
