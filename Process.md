@@ -13,8 +13,8 @@
 - Add changes about components versions to the Doc: <TODO>
 - Push `release/<version>` branch to the GitHub
 - Create PR to `master` branch
-- Check CI validations & PR reviews
-- After CI builds manual release will be available
+- Check CI validations & PR reviews (Azure Pipelines will automatically build packages)
+- After CI builds manual release will be available (release artifacts)
 - Manually run releases for selected components (Azure DevOps) (will be published to NuGet)
 - Merge `release/<version>` branch to the `master`
 - Create tag (for example`v2.0.0-beta4`)
