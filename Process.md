@@ -1,16 +1,44 @@
 
-### Development
-- Internal
+## Development
+- Internal members:
   - Checkout from master
-- External
+- External members:
   - Clone repository
 - Create PR to the `master` branch
 
-### Release
+## Release XToolkit components
 
-- Prepare to release:
-  - Check `master` branch for ready
-  - Update nuspec/s
-- Create new release via `release/new_version` branch from `master`;
-- Azure Pipelines will automatically build packages;
-- Release artifacts to the NuGet;
+- Create `release/<version>` branch
+- Update all `nuget/*.nuspec` (metadata * dependencies)
+- Add changes about components versions to the Doc: <TODO>
+- Push `release/<version>` branch to the GitHub
+- Create PR to `master` branch
+- Check CI validations & PR reviews
+- After CI builds manual release will be available
+- Manually run releases for selected components (Azure DevOps) (will be published to NuGet)
+- Merge `release/<version>` branch to the `master`
+- Create tag (for example`v2.0.0-beta4`)
+
+##### New milestone
+
+- Rename `vNext` milestone to `v2 beta N`, with text: [ All issues related to release v2.0 beta N of the WhiteLabel and components. ]
+- Close `v2 beta N` milestone
+- Create a new `vNext` milestone, with text: [ All issues related to release a future version of the WhiteLabel and components. ]
+
+##### GitHub release
+
+- Create new Github WL Release (based on previews with new version tag)
+
+##### README
+
+- Update `README.md`
+- Create new PR to `master` branch
+
+## Documentation
+
+- Checkout to `master` branch
+- Make changes in `documentation/*` folder
+- Build documentation via `cd documentation && ./build.sh`
+- Publish `_site` folder to `gh-pages` branch
+
+
