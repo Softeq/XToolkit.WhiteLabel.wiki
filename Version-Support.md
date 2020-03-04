@@ -1,51 +1,57 @@
-### Main Versions
+Actual for the latest release: [v2.0.0-beta4](https://github.com/Softeq/XToolkit.WhiteLabel/releases/tag/v2.0.0-beta4)
 
-#### Android
-- Minimal v5.0 (API level 21)
-- Target v10.0 (API level 29)
+## Main Versions
 
-#### iOS
-- iOS 11+
+- Android v5.0 (API level 21), target v10.0 (API level 29)
+- iOS 12+
 
-### Components Versions
+## Minimal Versions
 
-#### Common
+- Android v4.0 (API level 14) provided by support libraries
+- iOS 11
+
+## Components Versions
+
+### Common
+
 - netstandard 2.1
 - Android - target v10 (API level 29)
 - iOS 11+
 
-#### Bindings
+### Bindings
+
 - netstandard 2.1
 - Android - target v10 (API level 29)
-- iOS 11+:
+- iOS 11+
 
 ### Connectivity
 
 - netstandard 2.1
 - iOS 13+
 
-#### Permissions
-- netstandard 2.1
-- Android - target v10 (API level 29)
-
-#### Push Notifications
+### Permissions
 
 - netstandard 2.1
 - Android - target v10 (API level 29)
-- iOS 11+
 
-#### Remote
-
-- netstandard 2.1
-
-#### WhiteLabel
+### Push Notifications
 
 - netstandard 2.1
 - Android - target v10 (API level 29)
 - iOS 11+
 
+### Remote
 
-### Development environment
+- netstandard 2.1
+
+### WhiteLabel
+
+- netstandard 2.1
+- Android - target v10 (API level 29)
+- iOS 11+
+
+
+## Development environment
 
 Latest update [#262](https://github.com/Softeq/XToolkit.WhiteLabel/pull/262):
 
