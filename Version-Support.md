@@ -59,3 +59,7 @@ Latest update [#262](https://github.com/Softeq/XToolkit.WhiteLabel/pull/262):
 - Xcode 11.3.1+
 - Mono 6.6.0+
 - .NET SDK 3.1.102+
+
+## Related Resources
+
+- [Android Support Libraries - Version Support](https://developer.android.com/topic/libraries/support-library)
