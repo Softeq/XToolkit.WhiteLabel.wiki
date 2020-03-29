@@ -3,6 +3,15 @@
 
 - Install WL via [NuGet](https://www.nuget.org/packages/Softeq.XToolkit.WhiteLabel) or such as submodule.
 
+## Nuget deps
+
+Add to Droid csproj:
+
+```xml
+<PackageReference Include="Xamarin.AndroidX.Lifecycle.LiveData" Version="2.2.0" />
+<PackageReference Include="Xamarin.AndroidX.Legacy.Support.Core.Utils" Version="1.0.0" />
+```
+
 ## Configure project
 
 Remove `MainActivity.cs`.
