@@ -9,7 +9,7 @@ Remove `MainActivity.cs`.
 
 Create `MainApplication` in the root folder and paste the following code:
 
-```csharp
+```cs
 [Application]
 public class MainApplication : MainApplicationBase
 {
@@ -18,11 +18,6 @@ public class MainApplication : MainApplicationBase
     }
 
     protected override IBootstrapper Bootstrapper => new CustomBootstrapper();
-
-    protected override IList<Assembly> SelectAssemblies() => new List<Assembly>
-    {
-        GetType().Assembly // for auto-registration ViewModels by Activities
-    };
 }
 ```
 
@@ -53,15 +48,19 @@ public class SplashActivity : AppCompatActivity
 Create custom Bootsrapper:
 
 ```cs
-public class CustomBootstrapper : DroidBootstrapper
+public class CustomBootstrapper : DroidBootstrapperBase
 {
     protected override void ConfigureIoc(IContainerBuilder builder)
     {
-        base.ConfigureIoc(builder);
-
         builder.Singleton<JsonSerializer, IJsonSerializer>(); // for save states
 
         // you can register any dependencies here
+    }
+
+    protected override IList<Assembly> SelectAssemblies()
+    {
+        return base.SelectAssemblies()
+            .AddItem(GetType().Assembly); // for auto-registration ViewModels by Activities
     }
 }
 ```
