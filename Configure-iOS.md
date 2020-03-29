@@ -1,8 +1,6 @@
-
 ## Install
 
 - Install WL via [NuGet](https://www.nuget.org/packages/Softeq.XToolkit.WhiteLabel) or such as submodule.
-
 
 ## Configure AppDelegate
 
@@ -14,9 +12,9 @@ public class AppDelegate : AppDelegateBase
 {
     private UINavigationController _rootNavigationController;
 
-    public override bool FinishedLaunching(UIApplication application, NSDictionary launchOptions)
+    public override bool FinishedLaunching(UIApplication app, NSDictionary options)
     {
-        var _ = base.FinishedLaunching(application, launchOptions);
+        var _ = base.FinishedLaunching(app, options);
 
         // Init navigation
         _rootNavigationController = new UINavigationController();
@@ -37,11 +35,6 @@ public class AppDelegate : AppDelegateBase
     }
 
     protected override IBootstrapper Bootstrapper => new CustomBootstrapper();
-
-    protected override IList<Assembly> SelectAssemblies() => new List<Assembly>
-    {
-        GetType().Assembly // for auto-registration ViewModels by ViewControllers
-    };
 }
 ```
 
@@ -50,12 +43,16 @@ public class AppDelegate : AppDelegateBase
 Create custom Bootsrapper:
 
 ```cs
-public class CustomBootstrapper : IosBootstrapper
+public class CustomBootstrapper : IosBootstrapperBase
 {
+    protected override IList<Assembly> SelectAssemblies()
+    {
+        return base.SelectAssemblies()
+            .AddItem(GetType().Assembly); // for auto-registration ViewModels by ViewControllers
+    }
+
     protected override void ConfigureIoc(IContainerBuilder builder)
     {
-        base.ConfigureIoc(builder);
-
         // you can register any dependencies here
     }
 }
