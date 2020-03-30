@@ -22,6 +22,7 @@
 
 ##### New milestone
 
+- Open [Milestones](https://github.com/Softeq/XToolkit.WhiteLabel/milestones)
 - Rename `vNext` milestone to `v2 beta N`, with text: [ All issues related to release v2.0 beta N of the WhiteLabel and components. ]
 - Close `v2 beta N` milestone
 - Create a new `vNext` milestone, with text: [ All issues related to release a future version of the WhiteLabel and components. ]
