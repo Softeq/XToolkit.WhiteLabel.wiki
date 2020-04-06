@@ -8,9 +8,9 @@ The list has been broken down into sections, some of which can be done in parall
 Goals: Stability, Extensibility, Portability
 
 - [ ] WL: Improve error understanding during the setup
-- [x] Move to C#8 [#213](https://github.com/Softeq/XToolkit.WhiteLabel/pull/213)
-- [x] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/)(`FragmentFactory`, `FragmentContainerView`) [#240](https://github.com/Softeq/XToolkit.WhiteLabel/pull/240)
 - [ ] Tests for XToolkit.Common
+- [x] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/)(`FragmentFactory`, `FragmentContainerView`) [#240](https://github.com/Softeq/XToolkit.WhiteLabel/pull/240)
+
 
 #### Playground
 
