@@ -23,5 +23,4 @@
 - [Permissions](XToolkit-Permissions)
 - [PushNotifications](XToolkit-PushNotifications)
 - [Remote](XToolkit-Remote)
-- [WhiteLabel.Droid](WhiteLabel.Droid)
-- [WhiteLabel.iOS](WhiteLabel.iOS)
+- [WhiteLabel](XToolkit-WhiteLabel)
