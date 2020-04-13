@@ -8,6 +8,6 @@ Softeq.XToolkit.Connectivity |  Library over the [Xam.Plugin.Connectivity](https
 [Softeq.XToolkit.Permissions](XToolkit-Permissions) | Extended library over the [Plugin.Permissions](https://github.com/jamesmontemagno/PermissionsPlugin) that covered the common cases of working with permissions. | Core, Android, iOS
 [Softeq.XToolkit.PushNotifications](XToolkit-PushNotifications) | Rich implementation of common cases for push-notifications using APNs and Firebase Cloud Messaging. | Core, Android, iOS
 [Softeq.XToolkit.Remote](XToolkit-Remote) | Library provides a common way to make HTTP requests. | Core
-Softeq.XToolkit.WhiteLabel | MVVM framework (DI, Navigation, MVVM) that based on XToolkit components. | Core, Android, iOS
-Softeq.XToolkit.WhiteLabel.Essentials | Library over the XToolkit.WhiteLabel that contains optional components for any application (like ImagePicker). | Core, Android, iOS
-Softeq.XToolkit.WhiteLabel.Forms | Integration library for using XToolkit.WhiteLabel in [Xamarin.Forms](https://github.com/xamarin/Xamarin.Forms) projects. | Core
+[Softeq.XToolkit.WhiteLabel](XToolkit-WhiteLabel) | MVVM framework (DI, Navigation, MVVM) that based on XToolkit components. | Core, Android, iOS
+[Softeq.XToolkit.WhiteLabel.Essentials](XToolkit-WhiteLabel-Essentials) | Library over the XToolkit.WhiteLabel that contains optional components for any application (like ImagePicker). | Core, Android, iOS
+[Softeq.XToolkit.WhiteLabel.Forms]((XToolkit-WhiteLabel-Forms)) | Integration library for using XToolkit.WhiteLabel in [Xamarin.Forms](https://github.com/xamarin/Xamarin.Forms) projects. | Core
