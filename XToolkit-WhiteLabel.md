@@ -1,6 +1,6 @@
 ...
 
-## Used by
+## Base for
 
 - [WhiteLabel.iOS](XToolkit-WhiteLabel-iOS)
 - [WhiteLabel.Droid](XToolkit-WhiteLabel-Droid)
