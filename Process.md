@@ -13,7 +13,7 @@
 - Update all `nuget/*.nuspec` (metadata * dependencies)
 - Add changes about components versions to the Doc: [NuGet releases](https://docs.google.com/spreadsheets/d/1O3aUTIkiBffVMRg9qwfqUxqlXHCMx5qV_M1k2LgPrMY/edit?usp=sharing)
 - Push `release/beta4` branch to the GitHub
-- Create PR to `master` branch
+- Create PR to `master` branch [New beta version 4]
 - Check CI validations & PR reviews (Azure Pipelines will automatically build packages)
 - After CI builds manual release will be available (release artifacts)
 - Manually run releases for selected components (Azure DevOps) (will be published to NuGet)
