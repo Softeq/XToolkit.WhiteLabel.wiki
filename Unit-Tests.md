@@ -1,7 +1,6 @@
 Unit testing is a great idea. It provides for code coverage, is a resource for documentation, and it provides a vehicle for good design.
 
-
-...
+## Arranging your tests
 
 ### Arrange-Act-Assert
 
@@ -43,6 +42,16 @@ Format:
 - **Given**: _Given a certain setup or precondition exists for the test._
 - **When**: _When an action is performed._
 - **Then**: _Then the indicated result is expected._
+
+...
+
+### Structure
+
+#### Basic
+
+...
+
+#### Advanced
 
 ...
 
