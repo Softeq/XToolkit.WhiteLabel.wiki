@@ -1,4 +1,4 @@
-Actual for the latest release: [v2.0.0-beta4](https://github.com/Softeq/XToolkit.WhiteLabel/releases/tag/v2.0.0-beta4)
+Actual for the latest release: [v2.0.0-beta6](https://github.com/Softeq/XToolkit.WhiteLabel/releases/tag/v2.0.0-beta6)
 
 ## Main Versions
 
@@ -50,6 +50,17 @@ Actual for the latest release: [v2.0.0-beta4](https://github.com/Softeq/XToolkit
 - Android - target v10 (API level 29)
 - iOS 11+
 
+### WhiteLabel.Essentials
+
+- netstandard 2.1
+- Android - target v10 (API level 29)
+- iOS 11+
+
+### WhiteLabel.Forms
+
+- netstandard 2.1
+- Android - target v10 (API level 29)
+- iOS 11+
 
 ## Development environment
 
