@@ -7,9 +7,6 @@ The list has been broken down into sections, some of which can be done in parall
 
 Goals: Stability, Extensibility, Portability
 
-Done:
-- [x] Investigate of migration to [AndroidX](https://devblogs.microsoft.com/xamarin/androidx-for-xamarin/)(`FragmentFactory`, `FragmentContainerView`) [#240](https://github.com/Softeq/XToolkit.WhiteLabel/pull/240)
-
 In Progress:
 - [ ] WL: Improve error understanding during the setup
 - [ ] Tests for XToolkit.Common
