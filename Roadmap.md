@@ -19,6 +19,14 @@ ToDo:
 
 #### Playground
 
+#### Push Notifications
+
+To Improve:
+
+* [ ] Fix TODOs
+* [ ] Android: try to simplify setup flow
+* [ ] Create template project with setup for lib usage (possibly in WL)
+
 #### Process
 
 ### Future
