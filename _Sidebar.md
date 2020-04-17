@@ -1,25 +1,6 @@
 ## Wiki
 - [Home](Home) of the Wiki
-- [Manifesto](WhiteLabel-Manifesto)
 - [Roadmap](Roadmap)
-
-### Start
-
-- [Get Started](Get-Started)
-  - [Configure iOS](Configure-iOS)
-  - [Configure Android](Configure-Android)
-- [Create ViewModel](Create-ViewModel)
-- [Create Storyboard/ViewController](Create-Storyboard-ViewController)
-- [Create iOS Custom View](Create-iOS-Custom-View)
-- [Create Activity](Create-Activity)
 
 ### Features
 - [Page Navigation Service](Page-Navigation-Service)
-
-### [Components](XToolkit-Components)
-- [Common](XToolkit-Common)
-- [Bindings](XToolkit-Bindings)
-- [Permissions](XToolkit-Permissions)
-- [PushNotifications](XToolkit-PushNotifications)
-- [Remote](XToolkit-Remote)
-- [WhiteLabel](XToolkit-WhiteLabel)
