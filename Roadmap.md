@@ -9,10 +9,10 @@ Goals: Stability, Extensibility, Portability
 
 In Progress:
 - [ ] WL: Improve error understanding during the setup
-- [ ] Tests for XToolkit.Common
-- [ ] Documentation XToolkit.Common
+- [ ] Tests for XToolkit.Common [in progress]
+- [x] Documentation XToolkit.Common
 - [ ] Documentation XToolkit.Remote
-- [ ] Replace some functionality to [Xamarin.Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/get-started?tabs=macos%2Candroid) [#167](https://github.com/Softeq/XToolkit.WhiteLabel/issues/167)
+- [x] Replace some functionality to [Xamarin.Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/get-started?tabs=macos%2Candroid) [#167](https://github.com/Softeq/XToolkit.WhiteLabel/issues/167)
 
 ToDo:
 - [ ] Android: Add implementation for custom views
