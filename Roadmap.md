@@ -9,12 +9,7 @@ Goals: Stability, Extensibility, Portability
 
 In Progress:
 - [ ] WL: Improve error understanding during the setup
-- [x] Tests for XToolkit.Common
-- [x] Tests for XToolkit.Remote
 - [ ] Tests for XToolkit.WhiteLabel [in progress]
-- [x] Documentation XToolkit.Common
-- [x] Documentation XToolkit.Remote
-- [x] Replace some functionality to [Xamarin.Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/get-started?tabs=macos%2Candroid) [#167](https://github.com/Softeq/XToolkit.WhiteLabel/issues/167)
 
 ToDo:
 - [ ] Android: Add implementation for custom views
@@ -37,5 +32,7 @@ Road to Divine
 
 - [ ] Stabilization XToolkit.Common (ability to export to the separate repo, for support all Xtoolkit components), WL will use only Common NuGet
 - [ ] Discuss moving to [Multi-targeting](https://docs.microsoft.com/en-us/dotnet/standard/library-guidance/cross-platform-targeting#multi-targeting) (MS OS library guidance) (investigated by YP)
+- [ ] .NET MAUI integration
+- [ ] Migrate to .NET 6
 - [ ] Add Symbols for NuGet packages [(*)](https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg) (MS OS library guidance)
 - [ ] Investigate of migration to [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (`IJsonSerializer`) [Migration](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-migrate-from-newtonsoft-how-to) (made [@wcoder](https://github.com/wcoder))
