@@ -10,6 +10,7 @@ Goals: Stability, Extensibility, Portability
 In Progress:
 - [ ] WL: Improve error understanding during the setup
 - [ ] Tests for XToolkit.WhiteLabel [in progress]
+- [x] Add Symbols for NuGet packages [(*)](https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg) (MS OS library guidance)
 
 ToDo:
 - [ ] Android: Add implementation for custom views
@@ -34,5 +35,4 @@ Road to Divine
 - [ ] Discuss moving to [Multi-targeting](https://docs.microsoft.com/en-us/dotnet/standard/library-guidance/cross-platform-targeting#multi-targeting) (MS OS library guidance) (investigated by YP)
 - [ ] .NET MAUI integration
 - [ ] Migrate to .NET 6
-- [ ] Add Symbols for NuGet packages [(*)](https://docs.microsoft.com/en-us/nuget/create-packages/symbol-packages-snupkg) (MS OS library guidance)
 - [ ] Investigate of migration to [System.Text.Json](https://devblogs.microsoft.com/dotnet/try-the-new-system-text-json-apis/#user-content-performance) (`IJsonSerializer`) [Migration](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-migrate-from-newtonsoft-how-to) (made [@wcoder](https://github.com/wcoder))
